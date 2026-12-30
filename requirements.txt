@@ -1,0 +1,4 @@
+# Dependencias Python (probado con networkx==3.6.1, python-sat==1.9.dev28)
+# No requiere nauty ni compiladores externos.
+networkx>=3.2
+python-sat>=1.8

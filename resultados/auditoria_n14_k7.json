@@ -1,0 +1,310 @@
+{
+ "n": 14,
+ "k": 7,
+ "without_rolek_song": true,
+ "controls": {
+  "lex_ge_500_random": "PASS",
+  "gen_set_partitions_exact": "PASS",
+  "canonical_colors_pos_neg": "PASS",
+  "relaxed_no_dc_models_nx": [
+   {
+    "alpha": 4,
+    "d0": 9,
+    "edges": 74,
+    "omega_G": 5,
+    "alpha_G": 4,
+    "min_cn": 6,
+    "status": "SAT_VERIFIED"
+   },
+   {
+    "alpha": 3,
+    "d0": 9,
+    "edges": 70,
+    "omega_G": 5,
+    "alpha_G": 3,
+    "min_cn": 5,
+    "status": "SAT_VERIFIED"
+   }
+  ],
+  "status": "PASS"
+ },
+ "cases": [
+  {
+   "alpha": 6,
+   "d0": 8,
+   "vars": 5047,
+   "clauses": 20611,
+   "build_secs": 0.03,
+   "cadical153": {
+    "status": "UNSAT",
+    "secs": 0.01,
+    "conflicts": 0
+   },
+   "cadical195": {
+    "status": "UNSAT",
+    "secs": 0.03,
+    "conflicts": 0
+   },
+   "glucose4_drat": {
+    "status": "UNSAT",
+    "secs": 0.01,
+    "conflicts": 0,
+    "drat_lines": 0,
+    "drat_file": "C:\\Users\\lenne\\Desktop\\Erdos\\erdos_628\\cnf_n14_k7_clean\\n14_k7_clean_a6_d8.drat"
+   },
+   "maplechrono": null,
+   "cnf_file": "C:\\Users\\lenne\\Desktop\\Erdos\\erdos_628\\cnf_n14_k7_clean\\n14_k7_clean_a6_d8.cnf"
+  },
+  {
+   "alpha": 5,
+   "d0": 8,
+   "vars": 5231,
+   "clauses": 34546,
+   "build_secs": 0.07,
+   "cadical153": {
+    "status": "UNSAT",
+    "secs": 0.02,
+    "conflicts": 360
+   },
+   "cadical195": {
+    "status": "UNSAT",
+    "secs": 0.03,
+    "conflicts": 175
+   },
+   "glucose4_drat": {
+    "status": "UNSAT",
+    "secs": 0.01,
+    "conflicts": 4,
+    "drat_lines": 1602,
+    "drat_file": "C:\\Users\\lenne\\Desktop\\Erdos\\erdos_628\\cnf_n14_k7_clean\\n14_k7_clean_a5_d8.drat"
+   },
+   "maplechrono": null,
+   "cnf_file": "C:\\Users\\lenne\\Desktop\\Erdos\\erdos_628\\cnf_n14_k7_clean\\n14_k7_clean_a5_d8.cnf"
+  },
+  {
+   "alpha": 5,
+   "d0": 9,
+   "vars": 5348,
+   "clauses": 35184,
+   "build_secs": 0.07,
+   "cadical153": {
+    "status": "UNSAT",
+    "secs": 0.04,
+    "conflicts": 1004
+   },
+   "cadical195": {
+    "status": "UNSAT",
+    "secs": 0.03,
+    "conflicts": 1005
+   },
+   "glucose4_drat": {
+    "status": "UNSAT",
+    "secs": 0.02,
+    "conflicts": 2,
+    "drat_lines": 1568,
+    "drat_file": "C:\\Users\\lenne\\Desktop\\Erdos\\erdos_628\\cnf_n14_k7_clean\\n14_k7_clean_a5_d9.drat"
+   },
+   "maplechrono": null,
+   "cnf_file": "C:\\Users\\lenne\\Desktop\\Erdos\\erdos_628\\cnf_n14_k7_clean\\n14_k7_clean_a5_d9.cnf"
+  },
+  {
+   "alpha": 4,
+   "d0": 8,
+   "vars": 5376,
+   "clauses": 86728,
+   "build_secs": 0.29,
+   "cadical153": {
+    "status": "SAT",
+    "secs": 0.13,
+    "conflicts": 1217
+   },
+   "cadical195": {
+    "status": "SAT",
+    "secs": 0.11,
+    "conflicts": 1283
+   },
+   "glucose4_drat": {
+    "status": "SAT",
+    "secs": 0.14,
+    "conflicts": 2554,
+    "drat_lines": 0,
+    "drat_file": null
+   },
+   "maplechrono": {
+    "status": "SAT",
+    "secs": 1.29
+   },
+   "cnf_file": "C:\\Users\\lenne\\Desktop\\Erdos\\erdos_628\\cnf_n14_k7_clean\\n14_k7_clean_a4_d8.cnf"
+  },
+  {
+   "alpha": 4,
+   "d0": 9,
+   "vars": 5483,
+   "clauses": 87335,
+   "build_secs": 0.28,
+   "cadical153": {
+    "status": "UNSAT",
+    "secs": 0.15,
+    "conflicts": 2435
+   },
+   "cadical195": {
+    "status": "UNSAT",
+    "secs": 0.18,
+    "conflicts": 2401
+   },
+   "glucose4_drat": {
+    "status": "UNSAT",
+    "secs": 0.18,
+    "conflicts": 3716,
+    "drat_lines": 33163,
+    "drat_file": "C:\\Users\\lenne\\Desktop\\Erdos\\erdos_628\\cnf_n14_k7_clean\\n14_k7_clean_a4_d9.drat"
+   },
+   "maplechrono": null,
+   "cnf_file": "C:\\Users\\lenne\\Desktop\\Erdos\\erdos_628\\cnf_n14_k7_clean\\n14_k7_clean_a4_d9.cnf"
+  },
+  {
+   "alpha": 4,
+   "d0": 10,
+   "vars": 5600,
+   "clauses": 87973,
+   "build_secs": 0.29,
+   "cadical153": {
+    "status": "SAT",
+    "secs": 0.06,
+    "conflicts": 472
+   },
+   "cadical195": {
+    "status": "SAT",
+    "secs": 0.06,
+    "conflicts": 458
+   },
+   "glucose4_drat": {
+    "status": "SAT",
+    "secs": 0.08,
+    "conflicts": 880,
+    "drat_lines": 0,
+    "drat_file": null
+   },
+   "maplechrono": {
+    "status": "SAT",
+    "secs": 0.92
+   },
+   "cnf_file": "C:\\Users\\lenne\\Desktop\\Erdos\\erdos_628\\cnf_n14_k7_clean\\n14_k7_clean_a4_d10.cnf"
+  },
+  {
+   "alpha": 3,
+   "d0": 8,
+   "vars": 5472,
+   "clauses": 134074,
+   "build_secs": 0.47,
+   "cadical153": {
+    "status": "SAT",
+    "secs": 0.18,
+    "conflicts": 2015
+   },
+   "cadical195": {
+    "status": "SAT",
+    "secs": 0.42,
+    "conflicts": 4684
+   },
+   "glucose4_drat": {
+    "status": "SAT",
+    "secs": 0.07,
+    "conflicts": 566,
+    "drat_lines": 0,
+    "drat_file": null
+   },
+   "maplechrono": {
+    "status": "SAT",
+    "secs": 0.52
+   },
+   "cnf_file": "C:\\Users\\lenne\\Desktop\\Erdos\\erdos_628\\cnf_n14_k7_clean\\n14_k7_clean_a3_d8.cnf"
+  },
+  {
+   "alpha": 3,
+   "d0": 9,
+   "vars": 5579,
+   "clauses": 134681,
+   "build_secs": 0.48,
+   "cadical153": {
+    "status": "SAT",
+    "secs": 1.0,
+    "conflicts": 12129
+   },
+   "cadical195": {
+    "status": "SAT",
+    "secs": 5.05,
+    "conflicts": 74050
+   },
+   "glucose4_drat": {
+    "status": "SAT",
+    "secs": 2.09,
+    "conflicts": 41318,
+    "drat_lines": 0,
+    "drat_file": null
+   },
+   "maplechrono": {
+    "status": "SAT",
+    "secs": 2.69
+   },
+   "cnf_file": "C:\\Users\\lenne\\Desktop\\Erdos\\erdos_628\\cnf_n14_k7_clean\\n14_k7_clean_a3_d9.cnf"
+  },
+  {
+   "alpha": 3,
+   "d0": 10,
+   "vars": 5686,
+   "clauses": 135288,
+   "build_secs": 0.49,
+   "cadical153": {
+    "status": "UNSAT",
+    "secs": 12.61,
+    "conflicts": 275682
+   },
+   "cadical195": {
+    "status": "UNSAT",
+    "secs": 10.9,
+    "conflicts": 261979
+   },
+   "glucose4_drat": {
+    "status": "UNSAT",
+    "secs": 17.41,
+    "conflicts": 306718,
+    "drat_lines": 696766,
+    "drat_file": "C:\\Users\\lenne\\Desktop\\Erdos\\erdos_628\\cnf_n14_k7_clean\\n14_k7_clean_a3_d10.drat"
+   },
+   "maplechrono": null,
+   "cnf_file": "C:\\Users\\lenne\\Desktop\\Erdos\\erdos_628\\cnf_n14_k7_clean\\n14_k7_clean_a3_d10.cnf"
+  },
+  {
+   "alpha": 3,
+   "d0": 11,
+   "vars": 5803,
+   "clauses": 135926,
+   "build_secs": 0.67,
+   "cadical153": {
+    "status": "UNSAT",
+    "secs": 2.55,
+    "conflicts": 60899
+   },
+   "cadical195": {
+    "status": "UNSAT",
+    "secs": 2.41,
+    "conflicts": 58079
+   },
+   "glucose4_drat": {
+    "status": "UNSAT",
+    "secs": 2.74,
+    "conflicts": 65318,
+    "drat_lines": 222566,
+    "drat_file": "C:\\Users\\lenne\\Desktop\\Erdos\\erdos_628\\cnf_n14_k7_clean\\n14_k7_clean_a3_d11.drat"
+   },
+   "maplechrono": null,
+   "cnf_file": "C:\\Users\\lenne\\Desktop\\Erdos\\erdos_628\\cnf_n14_k7_clean\\n14_k7_clean_a3_d11.cnf"
+  }
+ ],
+ "all_unsat_c153": false,
+ "all_unsat_c195": false,
+ "all_unsat_g4_drat": false,
+ "overall": "INCOMPLETE",
+ "total_secs": 69.71
+}
